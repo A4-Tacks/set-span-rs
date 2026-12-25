@@ -1,5 +1,5 @@
 #![doc = include_str!("../README.md")]
-#![allow(clippy::needless_doctest_main)]
+#![allow(clippy::needless_doctest_main, clippy::doc_overindented_list_items)]
 
 use std::convert::identity;
 
@@ -41,7 +41,6 @@ impl StrExt for str {
     }
 }
 
-#[must_use]
 fn index_tt<I>(mut tt: TT, iter: &mut ParseIter<I>) -> Result<TT, TokenStream>
 where I: Iterator<Item = TT>,
 {
